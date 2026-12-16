@@ -57,7 +57,7 @@ const CONFIRM_COPY = {
     noCalcTitle: 'Rappel des conditions indicatives',
     noCalcBody: 'Votre demande sera étudiée avec notre taux annuel fixe de 3,0 %. Un conseiller vous transmettra le calcul détaillé de votre mensualité lors de l’échange.',
     note: 'Ce calcul est établi à titre indicatif sur la base du taux annuel de 3,0 %. Vos pièces justificatives restent strictement confidentielles.',
-    footer: 'Besoin de compléter votre dossier ? Répondez simplement à cet e-mail ou contactez-nous au +41 79 923 92 59.',
+    footer: 'Besoin de compléter votre dossier ? Répondez simplement à cet e-mail ou contactez-nous au +49 1573 3555018.',
     signature: 'L’équipe Finanzkredit',
   },
   de: {
@@ -79,7 +79,7 @@ const CONFIRM_COPY = {
     noCalcTitle: 'Hinweis zu unseren Konditionen',
     noCalcBody: 'Ihre Anfrage wird mit unserem festen Jahreszinssatz von 3,0 % geprüft. Ihren individuellen Ratenplan erhalten Sie direkt von Ihrem Berater.',
     note: 'Diese Berechnung dient als unverbindliche Orientierung auf Basis des festen Zinssatzes von 3,0 % p. a. Ihre Unterlagen werden streng vertraulich behandelt.',
-    footer: 'Sie haben noch Fragen? Antworten Sie einfach auf diese E-Mail oder erreichen Sie uns unter +41 79 923 92 59.',
+    footer: 'Sie haben noch Fragen? Antworten Sie einfach auf diese E-Mail oder erreichen Sie uns unter +49 1573 3555018.',
     signature: 'Ihr Finanzkredit-Team',
   },
   nl: {
@@ -101,7 +101,7 @@ const CONFIRM_COPY = {
     noCalcTitle: 'Overzicht van de voorwaarden',
     noCalcBody: 'Uw aanvraag wordt beoordeeld tegen onze vaste jaarlijkse rentevoet van 3,0 %. Uw adviseur bezorgt u een gedetailleerde berekening van uw maandbedrag.',
     note: 'Deze berekening is indicatief op basis van het vaste jaarlijkse tarief van 3,0 %. Uw documenten worden strikt vertrouwelijk verwerkt.',
-    footer: 'Heeft u nog vragen? Beantwoord gerust deze e-mail of bel ons op +41 79 923 92 59.',
+    footer: 'Heeft u nog vragen? Beantwoord gerust deze e-mail of bel ons op +49 1573 3555018.',
     signature: 'Het Finanzkredit-team',
   },
   en: {
@@ -123,7 +123,7 @@ const CONFIRM_COPY = {
     noCalcTitle: 'Indicative Rate Summary',
     noCalcBody: 'Your application is reviewed at our fixed annual interest rate of 3.0%. Your advisor will share your detailed monthly repayment schedule shortly.',
     note: 'This calculation is indicative based on our 3.0% fixed annual interest rate. All submitted documents remain strictly confidential.',
-    footer: 'Need to add details to your request? Simply reply to this email or call us at +41 79 923 92 59.',
+    footer: 'Need to add details to your request? Simply reply to this email or call us at +49 1573 3555018.',
     signature: 'The Finanzkredit Team',
   },
 }

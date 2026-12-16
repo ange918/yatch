@@ -251,8 +251,8 @@ export default function Contact() {
                 <h3 className="font-bold text-[#121110]">{t('apply.contactTitle')}</h3>
               </div>
               <ul className="space-y-3 text-sm text-[#4A453E]">
-                <li className="flex items-center gap-2"><Phone size={16} className="text-[#D2511A]" /><a href="tel:+41799239259" className="hover:text-[#D2511A] transition-colors font-semibold">+41 79 923 92 59</a></li>
-                <li className="flex items-center gap-2"><MessageCircle size={16} className="text-[#D2511A]" /><a href="https://wa.me/41799239259" target="_blank" rel="noopener noreferrer" className="hover:text-[#D2511A] transition-colors font-semibold">+41 79 923 92 59</a></li>
+                <li className="flex items-center gap-2"><Phone size={16} className="text-[#D2511A]" /><a href="tel:+4915733555018" className="hover:text-[#D2511A] transition-colors font-semibold">+49 1573 3555018</a></li>
+                <li className="flex items-center gap-2"><MessageCircle size={16} className="text-[#D2511A]" /><a href="https://wa.me/4915733555018" target="_blank" rel="noopener noreferrer" className="hover:text-[#D2511A] transition-colors font-semibold">+49 1573 3555018</a></li>
                 <li className="flex items-center gap-2"><Mail size={16} className="text-[#D2511A]" /><a href="mailto:contact@krediiwelt.com" className="hover:text-[#D2511A] transition-colors font-semibold">contact@krediiwelt.com</a></li>
               </ul>
             </Card>

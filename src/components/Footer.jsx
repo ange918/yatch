@@ -19,11 +19,11 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-white/75">
               <li>
                 <a
-                  href="tel:+41799239259"
+                  href="tel:+4915733555018"
                   className="inline-flex items-center gap-2 hover:text-[#D2511A] transition-colors font-medium"
                 >
                   <Phone size={14} className="text-[#D2511A] shrink-0" />
-                  <span>+41 79 923 92 59</span>
+                  <span>+49 1573 3555018</span>
                 </a>
               </li>
               <li>
