@@ -38,7 +38,7 @@ const DIGITAL_TOOLS = [
 
 const SUPPORT = [
   { bx: 'bx-chat', k: 'sp1' },
-  { bx: 'bx-phone', k: 'sp2', title: '+41 79 923 92 59', href: 'tel:+41799239259' },
+  { bx: 'bx-phone', k: 'sp2', title: '+49 1573 3555018', href: 'tel:+4915733555018' },
   { bx: 'bx-envelope', k: 'sp3', title: 'contact@krediiwelt.com', href: 'mailto:contact@krediiwelt.com' },
   { bx: 'bx-map-pin', k: 'sp4', title: 'Bankstraße 1, Frankfurt' },
 ]
